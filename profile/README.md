@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/JogBridge/.github/main/profile/assets/jogbridge.png" alt="" width="72">
+  <img src="https://raw.githubusercontent.com/JogBridge/.github/main/profile/assets/jogbridge.png?v=2" alt="" width="72">
 </p>
 <h1 align="center">JogBridge</h1>
 <p align="center">Map a DJ controller to shortcuts, scrolling, macros and MIDI on Windows.</p>
@@ -10,7 +10,7 @@
   <a href="https://github.com/JogBridge/community/discussions">Discussions</a>
 </p>
 
-![A Traktor Kontrol S2 MK1 in JogBridge, with the left jog wheel mapped to mouse movement](https://raw.githubusercontent.com/JogBridge/.github/main/profile/assets/s2.png)
+![A Traktor Kontrol S2 MK1 in JogBridge, with the left jog wheel mapped to mouse movement](https://raw.githubusercontent.com/JogBridge/.github/main/profile/assets/s2.png?v=2)
 
 ## Find your controller
 
