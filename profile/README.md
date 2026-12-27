@@ -9,7 +9,7 @@
 </p>
 
 <p align="center"><strong><a href="https://jogbridge.riyo.me/?lang=en#download">Download for Windows</a> &nbsp; · &nbsp; <a href="https://jogbridge.riyo.me/?lang=en#demo">Watch the demo</a> &nbsp; · &nbsp; <a href="https://jogbridge.riyo.me/?lang=en#controllers">Find your controller</a> &nbsp; · &nbsp; <a href="https://jogbridge.riyo.me/?lang=en#updates">Release history</a></strong></p>
-<p align="center"><strong>English</strong> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.ja.md">日本語</a></p>
+<p align="center"><strong>English</strong> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.ja.md">日本語</a> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.ko.md">한국어</a> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.zh-TW.md">繁體中文</a></p>
 
 ## Map your DJ controller to Windows
 

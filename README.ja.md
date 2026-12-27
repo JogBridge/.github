@@ -7,7 +7,7 @@
   <a href="https://github.com/JogBridge/controller-packs"><img alt="MIDI + HID" src="https://img.shields.io/badge/Input-MIDI%20%2B%20HID-555953?style=flat-square&amp;labelColor=252728"></a>
 </p>
 
-<p align="center"><a href="README.md">English</a> · <strong>日本語</strong></p>
+<p align="center"><a href="README.md">English</a> · <strong>日本語</strong> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
 | プロジェクト | 内容 |
 | --- | --- |

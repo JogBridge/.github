@@ -9,7 +9,7 @@
 </p>
 
 <p align="center"><strong><a href="https://jogbridge.riyo.me/?lang=ja#download">Windows版をダウンロード</a> &nbsp; · &nbsp; <a href="https://jogbridge.riyo.me/?lang=ja#demo">デモを見る</a> &nbsp; · &nbsp; <a href="https://jogbridge.riyo.me/?lang=ja#controllers">対応機種を探す</a> &nbsp; · &nbsp; <a href="https://jogbridge.riyo.me/?lang=ja#updates">更新履歴</a></strong></p>
-<p align="center"><a href="https://github.com/JogBridge">English</a> · <strong>日本語</strong></p>
+<p align="center"><a href="https://github.com/JogBridge">English</a> · <strong>日本語</strong> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.ko.md">한국어</a> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.zh-TW.md">繁體中文</a></p>
 
 ## DJコントローラーでWindowsを操作
 
