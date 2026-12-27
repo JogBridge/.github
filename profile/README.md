@@ -22,7 +22,7 @@ Turn a jog wheel to scrub a timeline, tap a pad to run a shortcut, or use a fade
 
 </details>
 
-The Windows release includes **91 controller layouts**, from the DDJ-FLX4 and Mixstream Pro to the Traktor Kontrol S2 MK1 and S4 MK3. Lighting and level meter support varies by model.
+The Windows release includes **105 controller layouts**, from the DDJ-FLX4 and Mixstream Pro to the Traktor Kontrol S2 MK1 and S4 MK3. Lighting and level meter support varies by model.
 
 **Using another controller?** Select it under **Input**, move a control and choose the detected input to assign an action. Use **Arrange controls** to build an editable layout.
 

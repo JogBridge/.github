@@ -22,7 +22,7 @@
 
 </details>
 
-Windows版には、DDJ-FLX4、Mixstream Pro、Traktor Kontrol S2 MK1・S4 MK3など、**91機種のレイアウト**を収録しています。LEDやレベルメーターへの出力は機種によって異なります。
+Windows版には、DDJ-FLX4、Mixstream Pro、Traktor Kontrol S2 MK1・S4 MK3など、**105機種のレイアウト**を収録しています。LEDやレベルメーターへの出力は機種によって異なります。
 
 **お使いの機種が一覧にない場合**は、「入力機器」で実機を選び、ノブやパッドを操作して、検出された入力に操作を割り当ててください。「自動配置」で編集可能なレイアウトを作れます。
 
