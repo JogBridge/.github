@@ -23,7 +23,7 @@
 
 ## Find your controller
 
-JogBridge includes [31 controller layouts](https://jogbridge.riyo.me/?lang=en#controllers), including the **Traktor Kontrol S2 MK1**, **Traktor Kontrol S4 MK3**, **DDJ-FLX4** and **Mixstream Pro**. The [public pack catalog](https://github.com/JogBridge/controller-packs#catalog) describes how the four published definitions were tested.
+JogBridge includes [32 controller layouts](https://jogbridge.riyo.me/?lang=en#controllers), including the **Traktor Kontrol S2 MK1**, **Traktor Kontrol S4 MK3**, **DDJ-FLX4** and **Mixstream Pro**. The [public pack catalog](https://github.com/JogBridge/controller-packs#catalog) describes how the four published definitions were tested.
 
 If you use a different controller, choose its **Input**, move a control and select the detected row to assign an action. **Arrange controls** builds a layout you can edit.
 
@@ -37,7 +37,7 @@ If you use a different controller, choose its **Input**, move a control and sele
 
 ## 対応機種を探す
 
-[31機種のレイアウト](https://jogbridge.riyo.me/?lang=ja#controllers)をメーカー名や型番で検索できます。初めて使う方は、[Windows版の導入手順](https://github.com/JogBridge/releases/blob/main/README.ja.md)と[24秒のデモ](https://jogbridge.riyo.me/?lang=ja#demo)をご覧ください。
+[32機種のレイアウト](https://jogbridge.riyo.me/?lang=ja#controllers)をメーカー名や型番で検索できます。初めて使う方は、[Windows版の導入手順](https://github.com/JogBridge/releases/blob/main/README.ja.md)と[24秒のデモ](https://jogbridge.riyo.me/?lang=ja#demo)をご覧ください。
 
 一覧にない機種でも「入力機器」で機器を選び、ボタンやノブを操作して、検出された入力に操作を割り当てられます。「自動配置」で編集用のレイアウトも作れます。
 
