@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://jogbridge.riyo.me/?lang=ko"><img src="https://raw.githubusercontent.com/JogBridge/.github/main/profile/assets/cover.jpg" alt="JogBridge — Windows용 DJ 컨트롤러 매핑" width="100%"></a>
+  <a href="https://jogbridge.riyo.me/ko/"><img src="https://raw.githubusercontent.com/JogBridge/.github/main/profile/assets/cover.jpg" alt="JogBridge — Windows용 DJ 컨트롤러 매핑" width="100%"></a>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://github.com/JogBridge">English</a> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.zh-CN.md">简体中文</a> · <a href="https://github.com/JogBridge/.github/blob/main/profile/README.zh-TW.md">繁體中文</a></p>
 
-[Windows 다운로드](https://jogbridge.riyo.me/?lang=ko#download) · [데모](https://jogbridge.riyo.me/?lang=ko#demo) · [지원 기기](https://jogbridge.riyo.me/?lang=ko#controllers) · [업데이트 내역](https://jogbridge.riyo.me/?lang=ko#updates)
+[Windows 다운로드](https://jogbridge.riyo.me/ko/downloads/) · [데모](https://jogbridge.riyo.me/ko/#demo) · [지원 기기](https://jogbridge.riyo.me/ko/controllers/) · [업데이트 내역](https://jogbridge.riyo.me/ko/#updates)
 
 DJ 컨트롤러를 Windows 앱에 연결하세요. 조그 휠로 타임라인을 이동하고, 패드로 단축키를 실행하고, 페이더로 앱별 볼륨을 조절할 수 있습니다.
 
@@ -24,6 +24,6 @@ Windows 버전은 105개 모델의 레이아웃을 제공합니다. 기종과 �
 | --- | --- |
 | [컨트롤러 요청](https://github.com/JogBridge/community/issues/new?template=01-controller-ko.yml) | 정확한 모델과 세대, 제조사 도면이나 위에서 찍은 사진 |
 | [오류 신고](https://github.com/JogBridge/community/issues/new?template=02-bug-ko.yml) | 앱과 Windows 버전, 재현 방법 및 예상 결과 |
-| [실기 테스트 공유](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-ko.yml) | 테스트한 컨트롤, LED 반응과 미터 움직임 |
+| [기기 사용 경험 공유](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-ko.yml) | 테스트한 컨트롤, LED 반응과 미터 움직임 |
 
-[다운로드](https://github.com/JogBridge/releases/blob/main/README.ko.md) · [팩 제작](https://github.com/JogBridge/controller-packs/blob/main/README.ko.md) · [커뮤니티](https://github.com/JogBridge/community/blob/main/README.ko.md) · [질문하기](https://github.com/JogBridge/community/discussions)
+[다운로드](https://github.com/JogBridge/releases/blob/main/README.ko.md) · [컨트롤러 팩](https://github.com/JogBridge/controller-packs/blob/main/README.ko.md) · [커뮤니티](https://github.com/JogBridge/community/blob/main/README.ko.md) · [질문하기](https://github.com/JogBridge/community/discussions)
