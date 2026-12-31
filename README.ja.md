@@ -13,7 +13,7 @@
 | --- | --- |
 | [組織プロフィール](profile/README.ja.md) | 製品紹介、デモ、対応機種 |
 | [Windows版](https://github.com/JogBridge/releases/blob/main/README.ja.md) | インストーラー、ポータブルZIP、チェックサム |
-| [コントローラーパック](https://github.com/JogBridge/controller-packs/blob/main/README.ja.md) | レイアウト、MIDI・HIDの定義、パックの作成方法 |
-| [コミュニティ](https://github.com/JogBridge/community/blob/main/README.ja.md) | 機種のリクエスト、実機テスト、不具合報告 |
+| [コントローラーパック](https://github.com/JogBridge/controller-packs/blob/main/README.ja.md) | 機種別レイアウトと読み込み方 |
+| [コミュニティ](https://github.com/JogBridge/community/blob/main/README.ja.md) | 機種のリクエスト、動作状況の共有、不具合報告 |
 
-[公式サイト](https://jogbridge.riyo.me/?lang=ja) · [更新履歴](https://jogbridge.riyo.me/?lang=ja#updates) · [ディスカッション](https://github.com/JogBridge/community/discussions)
+[公式サイト](https://jogbridge.riyo.me/ja/) · [更新履歴](https://jogbridge.riyo.me/ja/#updates) · [ディスカッション](https://github.com/JogBridge/community/discussions)

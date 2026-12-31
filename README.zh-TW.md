@@ -9,12 +9,12 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.zh-CN.md">简体中文</a> · <strong>繁體中文</strong></p>
 
-[下載 Windows 版](https://jogbridge.riyo.me/?lang=zh-TW#download) · [示範](https://jogbridge.riyo.me/?lang=zh-TW#demo) · [支援機型](https://jogbridge.riyo.me/?lang=zh-TW#controllers) · [更新記錄](https://jogbridge.riyo.me/?lang=zh-TW#updates)
+[下載 Windows 版](https://jogbridge.riyo.me/zh-tw/downloads/) · [示範](https://jogbridge.riyo.me/zh-tw/#demo) · [支援機型](https://jogbridge.riyo.me/zh-tw/controllers/) · [更新記錄](https://jogbridge.riyo.me/zh-tw/#updates)
 
 | 回饋渠道 | 需要的資訊 |
 | --- | --- |
 | [申請支援新機型](https://github.com/JogBridge/community/issues/new?template=01-controller-zh-TW.yml) | 準確型號、硬體版本及廠商圖紙或俯視照片 |
 | [報告問題](https://github.com/JogBridge/community/issues/new?template=02-bug-zh-TW.yml) | 應用及 Windows 版本、重現步驟和預期結果 |
-| [分享實機測試](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-zh-TW.yml) | 測試過的控制項、燈光反應及電平表變化 |
+| [分享裝置使用情形](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-zh-TW.yml) | 測試過的控制項、燈光反應及電平表變化 |
 
-[下載](https://github.com/JogBridge/releases/blob/main/README.zh-TW.md) · [製作控制器套件](https://github.com/JogBridge/controller-packs/blob/main/README.zh-TW.md) · [社群](https://github.com/JogBridge/community/blob/main/README.zh-TW.md) · [參與討論](https://github.com/JogBridge/community/discussions)
+[下載](https://github.com/JogBridge/releases/blob/main/README.zh-TW.md) · [控制器套件](https://github.com/JogBridge/controller-packs/blob/main/README.zh-TW.md) · [社群](https://github.com/JogBridge/community/blob/main/README.zh-TW.md) · [參與討論](https://github.com/JogBridge/community/discussions)

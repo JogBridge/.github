@@ -9,12 +9,12 @@
 
 <p align="center"><a href="README.md">English</a> · <a href="README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="README.zh-CN.md">简体中文</a> · <a href="README.zh-TW.md">繁體中文</a></p>
 
-[Windows 다운로드](https://jogbridge.riyo.me/?lang=ko#download) · [데모](https://jogbridge.riyo.me/?lang=ko#demo) · [지원 기기](https://jogbridge.riyo.me/?lang=ko#controllers) · [업데이트 내역](https://jogbridge.riyo.me/?lang=ko#updates)
+[Windows 다운로드](https://jogbridge.riyo.me/ko/downloads/) · [데모](https://jogbridge.riyo.me/ko/#demo) · [지원 기기](https://jogbridge.riyo.me/ko/controllers/) · [업데이트 내역](https://jogbridge.riyo.me/ko/#updates)
 
 | 문의 | 필요한 정보 |
 | --- | --- |
 | [컨트롤러 요청](https://github.com/JogBridge/community/issues/new?template=01-controller-ko.yml) | 정확한 모델과 세대, 제조사 도면이나 위에서 찍은 사진 |
 | [오류 신고](https://github.com/JogBridge/community/issues/new?template=02-bug-ko.yml) | 앱과 Windows 버전, 재현 방법 및 예상 결과 |
-| [실기 테스트 공유](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-ko.yml) | 테스트한 컨트롤, LED 반응과 미터 움직임 |
+| [기기 사용 경험 공유](https://github.com/JogBridge/community/issues/new?template=03-hardware-test-ko.yml) | 테스트한 컨트롤, LED 반응과 미터 움직임 |
 
-[다운로드](https://github.com/JogBridge/releases/blob/main/README.ko.md) · [팩 제작](https://github.com/JogBridge/controller-packs/blob/main/README.ko.md) · [커뮤니티](https://github.com/JogBridge/community/blob/main/README.ko.md) · [질문하기](https://github.com/JogBridge/community/discussions)
+[다운로드](https://github.com/JogBridge/releases/blob/main/README.ko.md) · [컨트롤러 팩](https://github.com/JogBridge/controller-packs/blob/main/README.ko.md) · [커뮤니티](https://github.com/JogBridge/community/blob/main/README.ko.md) · [질문하기](https://github.com/JogBridge/community/discussions)

@@ -13,7 +13,7 @@
 | --- | --- |
 | [Organization profile](profile/README.md) | Product overview, demo and supported hardware |
 | [Windows releases](https://github.com/JogBridge/releases) | Installer, portable ZIP and checksums |
-| [Controller packs](https://github.com/JogBridge/controller-packs) | Layouts, MIDI and HID definitions, and pack creation guides |
-| [Community](https://github.com/JogBridge/community) | Controller requests, hardware tests and bug reports |
+| [Controller packs](https://github.com/JogBridge/controller-packs) | Controller layouts and import instructions |
+| [Community](https://github.com/JogBridge/community) | Controller requests, feedback and bug reports |
 
-[Website](https://jogbridge.riyo.me/?lang=en) · [Release history](https://jogbridge.riyo.me/?lang=en#updates) · [Discussions](https://github.com/JogBridge/community/discussions)
+[Website](https://jogbridge.riyo.me/en/) · [Release history](https://jogbridge.riyo.me/en/#updates) · [Discussions](https://github.com/JogBridge/community/discussions)
